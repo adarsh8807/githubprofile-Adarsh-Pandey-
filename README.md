@@ -33,8 +33,8 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adarshpandey18&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adarshpandey18&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=adarsh8807&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adarsh8807&theme=tokyonight" height="165"/>
 </p>
 
 ### 🌐 Connect With Me
